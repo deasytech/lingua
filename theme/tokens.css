@@ -1,0 +1,118 @@
+@theme {
+  --font-sans: "Poppins-Regular";
+  --font-poppins: "Poppins-Regular";
+  --font-poppins-medium: "Poppins-Medium";
+  --font-poppins-semibold: "Poppins-SemiBold";
+  --font-poppins-bold: "Poppins-Bold";
+
+  --color-lingua-purple: #6c4ef5;
+  --color-lingua-deep-purple: #5b3bf6;
+  --color-lingua-blue: #4d8bff;
+  --color-lingua-green: #21c16b;
+
+  --color-success: #21c16b;
+  --color-warning: #ffc800;
+  --color-streak: #ff8a00;
+  --color-error: #ff4d4f;
+  --color-info: #4d8bff;
+
+  --color-text-primary: #0d132b;
+  --color-text-secondary: #6b7280;
+  --color-border: #e5e7eb;
+  --color-surface: #f6f7fb;
+  --color-background: #ffffff;
+
+  --radius-lingua-sm: 8px;
+  --radius-lingua-md: 12px;
+  --radius-lingua-lg: 20px;
+  --radius-lingua-xl: 24px;
+}
+
+@utility font-poppins {
+  font-family: "Poppins-Regular";
+}
+
+@utility font-poppins-medium {
+  font-family: "Poppins-Medium";
+}
+
+@utility font-poppins-semibold {
+  font-family: "Poppins-SemiBold";
+}
+
+@utility font-poppins-bold {
+  font-family: "Poppins-Bold";
+}
+
+@utility text-h1 {
+  color: var(--color-text-primary);
+  font-family: "Poppins-Bold";
+  font-size: 32px;
+  line-height: 38px;
+}
+
+@utility text-h2 {
+  color: var(--color-text-primary);
+  font-family: "Poppins-SemiBold";
+  font-size: 24px;
+  line-height: 31px;
+}
+
+@utility text-h3 {
+  color: var(--color-text-primary);
+  font-family: "Poppins-SemiBold";
+  font-size: 20px;
+  line-height: 26px;
+}
+
+@utility text-h4 {
+  color: var(--color-text-primary);
+  font-family: "Poppins-Medium";
+  font-size: 16px;
+  line-height: 22px;
+}
+
+@utility text-body-lg {
+  color: var(--color-text-primary);
+  font-family: "Poppins-Regular";
+  font-size: 16px;
+  line-height: 26px;
+}
+
+@utility text-body-md {
+  color: var(--color-text-primary);
+  font-family: "Poppins-Regular";
+  font-size: 14px;
+  line-height: 22px;
+}
+
+@utility text-body-sm {
+  color: var(--color-text-primary);
+  font-family: "Poppins-Regular";
+  font-size: 13px;
+  line-height: 21px;
+}
+
+@utility text-caption {
+  color: var(--color-text-secondary);
+  font-family: "Poppins-Regular";
+  font-size: 11px;
+  line-height: 15px;
+}
+
+@utility section-card {
+  background-color: var(--color-background);
+  border-color: rgba(229, 231, 235, 0.72);
+  border-radius: 20px;
+  border-width: 1px;
+}
+
+@utility section-title {
+  color: var(--color-lingua-deep-purple);
+  font-family: "Poppins-SemiBold";
+  font-size: 20px;
+  letter-spacing: 0px;
+  line-height: 26px;
+  text-transform: uppercase;
+}
+
